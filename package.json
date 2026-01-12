@@ -1,0 +1,47 @@
+{
+  "name": "@protocol-embedded-compliance/mastra",
+  "version": "0.1.0",
+  "description": "Protocol-Embedded Compliance (PEC) integration for Mastra AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "pec",
+    "protocol-embedded-compliance",
+    "mastra",
+    "mcp",
+    "eu-ai-act",
+    "gdpr",
+    "compliance",
+    "ai-agents"
+  ],
+  "author": "Lloyd Jones",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/protocol-embedded-compliance/mastra.git"
+  },
+  "homepage": "https://usepec.eu",
+  "peerDependencies": {
+    "@mastra/mcp": ">=0.14.0"
+  },
+  "devDependencies": {
+    "@mastra/mcp": "^0.14.5",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
